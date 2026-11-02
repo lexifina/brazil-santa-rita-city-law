@@ -1,0 +1,330 @@
+{
+ "country": {
+  "code": "BR-PB-SANTA-RITA",
+  "name": "Santa Rita",
+  "slug": "brazil-santa-rita-city",
+  "lang": "pt",
+  "tz": "America/Fortaleza",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Santa Rita (SAPL)",
+   "email": "sapl@santarita.pb.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Santa Rita, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.santarita.pb.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Santa Rita, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.santarita.pb.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Santa Rita, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.santarita.pb.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "6 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-02138": {
+   "label": "Lei nº 2.138, de 24 de novembro de 2023",
+   "title": "CONCEDE REAJUSTE SALARIAL AOS MEMBROS DO MAGISTÉRIO PÚBLICO MUNICIPAL, DEFINE O VALOR DA GEAD, E ADOTA OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2023-11-24",
+   "published": "2023-11-24",
+   "url": "https://sapl.santarita.pb.leg.br/norma/54",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00035": {
+   "label": "Lei Complementar nº 35, de 3 de outubro de 2023",
+   "title": "DISPÕE SOBRE A ALTERAÇÃO E CRIAÇÃO DE DISPOSITIVOS NA LEI COMPLEMENTAR MUNICIPAL N° 19/2019 E ADOTA OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2023-10-03",
+   "published": "2023-10-03",
+   "url": "https://sapl.santarita.pb.leg.br/norma/28",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-02114": {
+   "label": "Lei nº 2.114, de 28 de junho de 2023",
+   "title": "ALTERA O ARTIGO 53 DA LEI MUNICIPAL Nº 875/1997, QUE DISPÕE SOBRE O REGIME JURÍDICO ÚNICO DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE SANTA RITA/PB, E ADOTA OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2023-06-28",
+   "published": "2023-06-28",
+   "url": "https://sapl.santarita.pb.leg.br/norma/59",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-02113": {
+   "label": "Lei nº 2.113, de 28 de junho de 2023",
+   "title": "DISPÕE SOBRE A ABERTURA DE CRÉDITO ADICIONAL ESPECIAL AO ORÇAMENTO VIGENTE, E ADOTA OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2023-06-28",
+   "published": "2023-06-28",
+   "url": "https://sapl.santarita.pb.leg.br/norma/61",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-02106": {
+   "label": "Lei nº 2.106, de 28 de abril de 2023",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A PAGAR AS EMPRESAS DE SERVIÇOS DE TRANSPORTE PÚBLICO MUNICIPAL OS VALORES RECEBIDOS DA UNIÃO A TÍTULO DE AUXÍLIO CRIADO PELA EMENDA CONSTITUCIONAL N° 123/2022 E ADOTA OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2023-04-28",
+   "published": "2023-05-03",
+   "url": "https://sapl.santarita.pb.leg.br/norma/14",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-02105": {
+   "label": "Lei nº 2.105, de 28 de abril de 2023",
+   "title": "Autoriza o remanejamento, a transposição e a transferência de fontes de recursos das dotações orçamentárias constantes da lei n° 2095/2022 - Lei orçamentária anual para 2023",
+   "kind": "law",
+   "enacted": "2023-04-28",
+   "published": "2023-04-28",
+   "url": "https://sapl.santarita.pb.leg.br/norma/16",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-02138",
+   "short": "Lei 2138/2023",
+   "title": "Lei nº 2.138, de 24 de novembro de 2023",
+   "url": "https://sapl.santarita.pb.leg.br/norma/54",
+   "first_law": "lei-2023-02138",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-24",
+     "source_url": "https://sapl.santarita.pb.leg.br/media/sapl/public/normajuridica/2023/54/diario-oficial-n.-2088-24-de-novembro-de-2023-1_1.pdf",
+     "sha256": "4d2f2d15600041fbc4ff5bd843f5d09eabeb5dbbbf28e71b448da2e12ed4d962",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI MUNICIPAL Nº 2.138/2023 CONCEDE REAJUSTE SALARIAL AOS MEMBROS DO MAGISTÉRIO PÚBLICO MUNICIPAL, DEFINE O VALOR DA GEAD, E ADOTA OUTRAS PROVIDÊNCIAS.\nO PREFEITO CONSTITUCIONAL DE SANTA RITA, ESTADO DA PARAÍBA, no uso de suas atribuições legais, faz saber que a Câmara de Vereadores aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica concedido reajuste salarial aos membros do Magistério Público do Município de Santa Rita/PB, conforme os cargos e valores fixados nas tabelas I, II e III constantes do Anexo Único desta Lei, de forma a cumprir o piso salarial profissional nacional do magistério público.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O valor da GEAD (Gratificação de Estimulo e Apoio à Docência), prevista aos membros do Magistério Público do Município de Santa Rita/PB, fica definido nos termos nas Tabelas I, II e III constantes do Anexo Único desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A presente Lei terá efeitos financeiros retroativos a partir do dia 1º de janeiro de 2023, cujos valores retroativos devem ser pagos em 10 (dez) parcelas mensais a partir de janeiro de 2024 aos servidores que tiveram seus vencimentos alterados por esta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, em especial as Tabelas I, II e III constantes do Anexo Único da Lei Municipal nº 2.046, de 24 de fevereiro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.138, de 24 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00035",
+   "short": "LC 35/2023",
+   "title": "Lei Complementar nº 35, de 3 de outubro de 2023",
+   "url": "https://sapl.santarita.pb.leg.br/norma/28",
+   "first_law": "lc-2023-00035",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-03",
+     "source_url": "https://sapl.santarita.pb.leg.br/media/sapl/public/normajuridica/2023/28/diario-oficial-n.-2055-03-de-outubro-de-2023.pdf",
+     "sha256": "a4f60a9795656785c88070a1cf0b707dac64d608a6f1bf599c24b07d12514740",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR MUNICIPAL Nº 35/2023 DISPÕE SOBRE ALTERAÇÃO E CRIAÇÃO DE DISPOSITIVOS NA LEI COMPLEMENTAR MUNICIPAL Nº 19/2019, E ADOTA OUTRAS PROVIDÊNCIAS.\nO PREFEITO CONSTITUCIONAL DE SANTA RITA, ESTADO DA PARAÍBA, no uso de suas atribuições legais, faz saber que a Câmara de Vereadores aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O § 2º do artigo 48 da Lei Complementar Municipal nº 19, de 07 de maio de 2019, passará a vigorar com a seguinte redação:\n\"§ 2º Excetuada a hipótese de fixação dos honorários de sucumbência ou arbitrados judicialmente, os honorários corresponderão de 10% (dez por cento) até 20% (vinte por cento) do valor total devido a Fazenda Pública Municipal, aplicável para qualquer atividade exercida pela Procuradoria-Geral do Município.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam criados os §§ 4º, 5º, 6º, 7º, 8º e 9º no artigo 48 da Lei Complementar Municipal nº 19, de 07 de maio de 2019, com a seguinte redação:\n\"§ 4º A autorização para inclusão em regime de parcelamento ou para pagamento a vista de débitos tributários e não tributários inscritos em dívida ativa ou dívida de parcelamento, será exclusivamente concedida pela Procuradoria-Geral do Município por meio de Memorando/Ofício Interno enviado diretamente à Secretaria Municipal de Finanças.\"\n\"§ 5º A baixa/encerramento de débito inscrito em dívida ativa também dependerá de autorização concedida pela Procuradoria-Geral do Município por meio de Memorando/Ofício Interno enviado diretamente à Secretaria Municipal de Finanças.\"\n\"§ 6º Não serão considerados válidos os processos realizados em desobediência aos §§ 4º e 5º deste artigo.\"\n\"§ 7º A atuação da Procuradoria-Geral do Município prevista no § 4º deste artigo resulta no pagamento de honorários advocatícios nos termos do § 2º deste artigo, independente da existência de ação judicial em curso.\"\n\"§ 8º Os honorários pagos nos termos do § 2º deste artigo poderão ser parcelados de acordo com Portaria a ser emitida pelo Procurador-Geral do Município, que estabelecerá os seus critérios.\"\n\"§ 9º A fixação do percentual dos honorários pagos nos termos do § 2º deste artigo e a forma de pagamento serão definidos em Portaria a ser emitida pelo Procurador-Geral do Município.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nGabinete do Prefeito Municipal de Santa Rita, Estado da Paraíba, em 03 de Outubro de 2023.\nEmerson Fernandes A. Panta Prefeito Constitucional Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA RESOLUÇÃO N° 33, DE 29 DE SETEMBRO DE 2023.\nDispõe sobre a nomeação do 1º suplente do Conselho Tutelar da 2ª Região.\nO CONSELHO MUNICIPAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE DE SANTA RITA-CMDCA/SR, no uso de suas atribuições conforme a Lei 1653/2015;\nCONSIDERANDO o pedido de afastamento da Conselheira Tutelar Sra. MIRTES DIAS CUNHA (Titular) para gozo de férias, assegurado pela Lei Federal nº 12.696/2012.\nCONSIDERANDO a Lei Municipal nº 1653/2015, art.93, ocorrendo vacância ou afastamento de quaisquer dos membros titulares do Conselho Tutelar, o Conselho Municipal dos Direitos da Criança e do Adolescente convocará a/o suplente para o preenchimento da vaga.\n§ 1º Os Conselheiros Tutelares suplentes serão convocados de acordo com a ordem de votação e receberão remuneração proporcional aos dias que atuarem no órgão, sem prejuízo da remuneração dos titulares quando em gozo de licenças e férias regulamentares.\nRESOLVE:\nArt. 1º - Convocar e empossar a senhora ANATILDE CAMPOS AQUINO DA SILVA (1º Suplente da 2ª Região) para assumir a função de Conselheira Tutelar, no período de 02 de outubro de 2023 a 31 de outubro de 2023.\nArt. 2° - Esta resolução entrará em vigor a partir da data de sua publicação.\nPublique-se;\nSanta Rita, 29 de Setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 35, de 3 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-02114",
+   "short": "Lei 2114/2023",
+   "title": "Lei nº 2.114, de 28 de junho de 2023",
+   "url": "https://sapl.santarita.pb.leg.br/norma/59",
+   "first_law": "lei-2023-02114",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-28",
+     "source_url": "https://sapl.santarita.pb.leg.br/media/sapl/public/normajuridica/2023/59/diario-oficial-n.-1988-28-de-junho-de-2023.pdf",
+     "sha256": "1595423891eff820d4000c712994837b412b494248e2bcdc0527c3be48d0d75b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI MUNICIPAL Nº 2.114/2023 ALTERA O ARTIGO 53 DA LEI MUNICIPAL Nº 875/1997, QUE DISPÕE SOBRE O REGIME JURÍDICO ÚNICO DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE SANTA RITA/PB, E ADOTA OUTRAS PROVIDÊNCIAS.\nO PREFEITO CONSTITUCIONAL DE SANTA RITA, ESTADO DA PARAÍBA, no uso de suas atribuições legais, faz saber que a Câmara de Vereadores aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O artigo 53 da Lei Municipal nº 875, de 18 de novembro de 1997, passa a vigorar com a seguinte redação:\n\"Art. 53. A gratificação natalina será paga até o dia 20 (vinte) do mês de dezembro de cada ano, podendo uma parcela de 50% (cinquenta por cento) ser adiantada entre os meses de fevereiro e novembro de cada ano.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nGabinete do Prefeito Municipal de Santa Rita, Estado da Paraíba, em 28 de Junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.114, de 28 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-02113",
+   "short": "Lei 2113/2023",
+   "title": "Lei nº 2.113, de 28 de junho de 2023",
+   "url": "https://sapl.santarita.pb.leg.br/norma/61",
+   "first_law": "lei-2023-02113",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-28",
+     "source_url": "https://sapl.santarita.pb.leg.br/media/sapl/public/normajuridica/2023/61/diario-oficial-n.-1988-28-de-junho-de-2023.pdf",
+     "sha256": "1595423891eff820d4000c712994837b412b494248e2bcdc0527c3be48d0d75b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI MUNICIPAL Nº 2.113/2023 DISPÕE SOBRE A ABERTURA DE CRÉDITO ADICIONAL ESPECIAL AO ORÇAMENTO VIGENTE, E ADOTA OUTRAS PROVIDÊNCIAS.\nO PREFEITO CONSTITUCIONAL DE SANTA RITA, ESTADO DA PARAÍBA, no uso de suas atribuições legais, faz saber que a Câmara de Vereadores aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica aberto o crédito adicional especial, no montante de R$ 1.145.907,05 (hum milhão, cento e quarenta e cinco mil, novecentos e sete reais e cinco centavos), destinados ao esforço de dotação do orçamento público do Município de Santa Rita-PB, vigente como segue, visando fomentar as ações que serão desenvolvidas no âmbito da Política Pública ligada ao segmento artístico cultural com dotações orçamentárias ligadas às ações contempladas pela Lei Federal Complementar nº 195, de 08 de julho de 2022, conhecida como \"Lei Paulo Gustavo\", para instruir e dar celeridade e efetividade às ações.\nParágrafo único. As despesas decorrentes da aplicação desta Lei correrão por conta das seguintes rubricas orçamentárias:\n02.12 - 13.392.007.2.208 - Incentivo e Promoção de Eventos e atividades Artística e Culturais Recurso: 715 - Transferências Destinadas ao Setor Cultural - LC nº 195/2022 - Art. 5º - Audiovisual 33.90.36.00 - Outros serviços de terceiros - pessoa física R$ 244.644,61 33.90.39.00 - Outros serviços de terceiros - pessoa jurídica R$ 570.897,44 Valor Total: R$ 815.542,05 Recurso: 716 - Transferências Destinadas ao Setor Cultural - LC nº 195/2022 - Art. 8º - Demais Setores da Cultura 33.90.36.00 - Outros serviços de terceiros - pessoa física R$ 198.219,00 33.90.39.00 - Outros serviços de terceiros - pessoa jurídica R$ 132.146,00 Valor Total: R$ 330.365,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Constituem fontes de recursos para atender a execução do crédito especial mencionado no art. 1º desta Lei, a fim de se respeitar às disposições legais previstas na Lei Federal nº 4.320, de 17 de março de 1964, o excesso de arrecadação dos recursos da \"Lei Paulo Gustavo\", totalizando a importância de R$ 1.145.907,05 (hum milhão, cento e quarenta e cinco mil, novecentos e sete reais e cinco centavos).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nGabinete do Prefeito Municipal de Santa Rita, Estado da Paraíba, em 28 de Junho de 2023.\nEmerson Fernandes A. Panta Prefeito Constitucional LEI MUNICIPAL Nº 2.114/2023 ALTERA O ARTIGO 53 DA LEI MUNICIPAL Nº 875/1997, QUE DISPÕE SOBRE O REGIME JURÍDICO ÚNICO DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE SANTA RITA/PB, E ADOTA OUTRAS PROVIDÊNCIAS.\nO PREFEITO CONSTITUCIONAL DE SANTA RITA, ESTADO DA PARAÍBA, no uso de suas atribuições legais, faz saber que a Câmara de Vereadores aprovou e eu sanciono a seguinte Lei:\nArt. 1º - O artigo 53 da Lei Municipal nº 875, de 18 de novembro de 1997, passa a vigorar com a seguinte redação:\n\"Art. 53. A gratificação natalina será paga até o dia 20 (vinte) do mês de dezembro de cada ano, podendo uma parcela de 50% (cinquenta por cento) ser adiantada entre os meses de fevereiro e novembro de cada ano.\"\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nGabinete do Prefeito Municipal de Santa Rita, Estado da Paraíba, em 28 de Junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.113, de 28 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-02106",
+   "short": "Lei 2106/2023",
+   "title": "Lei nº 2.106, de 28 de abril de 2023",
+   "url": "https://sapl.santarita.pb.leg.br/norma/14",
+   "first_law": "lei-2023-02106",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-03",
+     "source_url": "https://sapl.santarita.pb.leg.br/media/sapl/public/normajuridica/2023/14/diario-oficial-n.-1952-03-de-maio-de-2023.pdf",
+     "sha256": "4ca6ec2e52b210d3c30b3449ae6bba89353a39766e9315ee8e221a6556a03cc9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI MUNICIPAL Nº 2.106/2023 AUTORIZA O PODER EXECUTIVO MUNICIPAL A PAGAR ÀS EMPRESAS DE SERVIÇOS DE TRANSPORTE PÚBLICO MUNICIPAL OS VALORES RECEBIDOS DA UNIÃO A TÍTULO DE AUXÍLIO CRIADO PELA EMENDA CONSTITUCIONAL Nº 123/2022, E ADOTA OUTRAS PROVIDÊNCIAS.\nO PREFEITO CONSTITUCIONAL DE SANTA RITA, ESTADO DA PARAÍBA, no uso de suas atribuições legais, faz saber que a Câmara de Vereadores aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Poder Executivo Municipal autorizado a pagar às empresas de serviços de transporte público municipal os valores recebidos da União a título de auxílio no custeio ao direito previsto no § 2º do art. 230 da Constituição Federal, regulamentado no art. 39 da Lei Federal nº 10.741, de 1º de outubro de 2013 (Estatuto do Idoso), nos exatos termos autorizados pela Emenda Constitucional nº 123, de 14 de julho de 2022.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo Municipal abertura de crédito especial ao orçamento vigente para cobertura das despesas previstas nesta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nGabinete do Prefeito Municipal de Santa Rita, Estado da Paraíba, em 03 de Maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.106, de 28 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-02105",
+   "short": "Lei 2105/2023",
+   "title": "Lei nº 2.105, de 28 de abril de 2023",
+   "url": "https://sapl.santarita.pb.leg.br/norma/16",
+   "first_law": "lei-2023-02105",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-28",
+     "source_url": "https://sapl.santarita.pb.leg.br/media/sapl/public/normajuridica/2023/16/diario-oficial-n.-1950-28-de-abril-de-2023.pdf",
+     "sha256": "f1800015ea7bd12e131428a5d4a2c935a00f865b32393b81a62af567766fa123",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI MUNICIPAL Nº 2.105/2023 EMENTA:\nAUTORIZA O REMANEJAMENTO, A TRANSPOSIÇÃO E A TRANSFERÊNCIA DE FONTES DE RECURSOS DAS DOTAÇÕES ORÇAMENTÁRIAS CONSTANTES DA LEI N.\n2.095/2022 - LEI ORÇAMENTÁRIA ANUAL PARA 2023.\nO PREFEITO CONSTITUCIONAL DE SANTA RITA, ESTADO DA PARAÍBA, no uso de suas atribuições legais, faz saber que a Câmara de Vereadores aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Prefeito Municipal autorizado a efetuar o remanejamento, transposição e transferência de dotações por anulação de dotação de um órgão para outro, de uma categoria de programação para outra, de uma fonte de recurso para outro, e ainda de uma categoria econômica para outra, de acordo com o que preceitua o Inciso VI, do Art. 167, da Constituição Federal, combinado com o artigo 66 da Lei 4.320/64, limitado em 50% (cinquenta por cento), das despesas fixadas na LOA.\nParágrafo Único - O limite já estabelecido na LOA/2023, de que trata o art. 1º, fica definido no limite único para suplementação de dotação já autorizado na Lei Orçamentaria e remanejamento e transposição de dotações orçamentarias de uma categoria econômica para outra, conforme já definido no\n"
+      },
+      "art-0167": {
+       "label": "Art. 167",
+       "kind": "article",
+       "text": "Art. 167, da Constituição Federal, de que trata a presente Lei.\nArt. 2º - O limite autorizado no Artigo anterior, não serão computadas os créditos suplementares abertos que se destinar a:\nI - Pessoal e Encargos Sociais;\nII - Parcelamentos Previdenciários;\nIII - Precatórios Judiciais;\nArt. 3º - Para os fins desta Lei, entende-se como:\nI.\nRemanejamento:\nmovimentação de dotações de um órgão para outro decorrente de reformas administrativas, alteração na estrutura organizacional, bem como necessidades orçamentárias do órgão;\nII.\nTransposição:\nautorização para transferências de saldo de dotações orçamentárias, de categorias econômicas diferentes bem como de programas deferentes;\nIII.\nTransferências:\nautorizações para suplementações orçamentárias dentro da mesma categoria econômica, grupo de natureza da despesa, ou elemento econômico (desdobramento).\nArt. 4º - A autorização contida no caput do Art. 1º desta Lei permitirá que o Prefeito Municipal, respeitadas as demais normas constitucionais, possa efetuar:\nI.\nRemanejamento e suplementação de dotações orçamentárias com a finalidade de ajustar os orçamentos de órgãos reestruturados, utilizando como fonte de recursos o previsto no inciso III, do § 1º. do Art. 43 da Lei nº 4.320/64, até o montante dos saldos das dotações orçamentárias dos respectivos órgãos reestruturados;\nII.\nRemanejamento e suplementação de dotações orçamentárias em caso de movimentação de pessoal de uma unidade orçamentária para outra;\nIII.\nTransposição de recursos de uma unidade orçamentária para outra, ou de uma categoria de programação para outra.\nArt. 5º - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nGabinete do Prefeito Municipal de Santa Rita, Estado da Paraíba, em 28 de Abril de 2023.\nEMERSON FERNANDES ALVINO PANTA Prefeito Constitucional PORTARIA Nº.094/2023 Dispõe sobre nomeação para cargo de provimento em comissão e adota outras providências.\nO PREFEITO CONSTITUCIONAL DO MUNICÍPIO DE SANTA RITA, Estado da Paraíba, no uso das atribuições previstas na Lei Orgânica do Município e com base na Lei Complementar Municipal nº 16/2018 de 06 de julho de 2018, art. 52;\nRESOLVE:\nArt. 1ºNomear o Senhor João Alves do Nascimento Junior, para exercer o cargo de Assessor Especial I, símbolo CCM-IV, de provimento em comissão, com lotação fixada no Gabinete do Prefeito, do Município de Santa Rita - PB.\nArt. 2ºEsta Portaria tem seus efeitos a partir de um de maio de dois mil e vinte e três.\nSanta Rita - PB, 28 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.105, de 28 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

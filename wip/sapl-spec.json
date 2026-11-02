@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-santa-rita-city-law",
+ "host": "sapl.santarita.pb.leg.br",
+ "city": "Santa Rita",
+ "uf": "PB",
+ "code": "BR-PB-SANTA-RITA",
+ "slug": "brazil-santa-rita-city",
+ "tz": "America/Fortaleza",
+ "email_domain": "santarita.pb.leg.br",
+ "laws": true
+}
