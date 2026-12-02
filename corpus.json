@@ -1,0 +1,21 @@
+{
+ "corpus": "br/paraiba/santa-rita/acts",
+ "path": "brazil/paraiba/santa-rita/acts",
+ "acts": 36,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Santa Rita (SAPL)",
+ "name": "Santa Rita",
+ "code": "BR-PB-SANTA-RITA",
+ "language": "pt",
+ "coverage": "36 acts, 36 dated versions from 2023-04-28 to 2024-11-25; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2023-04-28",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Câmara Municipal de Santa Rita (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
